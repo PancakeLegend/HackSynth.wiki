@@ -50,6 +50,6 @@
 ## VCA
 
 - [x] Order parts
-- [ ] Schematic
+- [x] Schematic - Trimpots?
 - [ ] Breadboard
 - [ ] V1 PCB
