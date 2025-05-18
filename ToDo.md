@@ -1,7 +1,7 @@
 ## Power
 
 - [x] Order parts
-- [ ] Schematic
+- [x] Schematic
 - [ ] Breadboard
 - [ ] V1 PCB
 
@@ -14,8 +14,8 @@
 
 ## VCO
 
-- [ ] Order parts
-- [ ] Schematic
+- [x] Order parts
+- [x] Schematic
 - [ ] Breadboard
 - [ ] V1 PCB
 
