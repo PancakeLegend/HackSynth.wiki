@@ -49,7 +49,7 @@
 
 ## VCA
 
-- [ ] Order parts
+- [x] Order parts
 - [ ] Schematic
 - [ ] Breadboard
 - [ ] V1 PCB
