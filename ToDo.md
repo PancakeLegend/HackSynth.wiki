@@ -3,7 +3,7 @@
 - [x] Order parts
 - [x] Schematic
 - [ ] Breadboard
-- [ ] V1 PCB
+- [x] V1 PCB
 
 ## MIDI to CV
 
