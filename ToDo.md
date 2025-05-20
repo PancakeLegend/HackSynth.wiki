@@ -43,5 +43,5 @@
 ## VCA
 
 - [x] Order parts
-- [x] Schematic - Trimpots?
+- [x] Schematic
 - [ ] V1 PCB
