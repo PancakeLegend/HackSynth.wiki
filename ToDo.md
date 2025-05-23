@@ -41,7 +41,7 @@
 - [ ] Schematic
 - [ ] V1 PCB
 
-## VCA
+## - [x] VCA
 
 - [x] Order parts
 - [x] Schematic
