@@ -1,4 +1,4 @@
-## Power
+## Power ✔️
 
 - [x] Order parts
 - [x] Schematic
@@ -41,7 +41,7 @@
 - [ ] Schematic
 - [ ] V1 PCB
 
-## - [x] VCA
+## VCA ✔️
 
 - [x] Order parts
 - [x] Schematic
