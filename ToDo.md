@@ -6,9 +6,8 @@
 
 ## MIDI to CV
 
-- [ ] Source Design
 - [ ] Order parts
-- [ ] Schematic
+- [x] Schematic
 - [ ] V1 PCB
 
 ## VCO
