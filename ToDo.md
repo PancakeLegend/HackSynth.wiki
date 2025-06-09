@@ -4,9 +4,9 @@
 - [x] Schematic
 - [x] V1 PCB
 
-## MIDI to CV
+## MIDI to CV ✔️
 
-- [ ] Order parts
+- [x] Order parts
 - [x] Schematic
 - [x] V1 PCB
 
