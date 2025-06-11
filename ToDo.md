@@ -36,7 +36,7 @@
  
 ## Mixer + Noise Source
 
-- [ ] Order parts
+- [x] Order parts
 - [x] Schematic
 - [ ] V1 PCB
 
