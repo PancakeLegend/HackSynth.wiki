@@ -24,13 +24,13 @@
 
 ## VCF
 
-- [ ] Order parts
+- [x] Order parts
 - [ ] Schematic
 - [ ] V1 PCB
 
 ## ASDR
 
-- [ ] Order parts
+- [x] Order parts
 - [ ] Schematic
 - [ ] V1 PCB 
  
