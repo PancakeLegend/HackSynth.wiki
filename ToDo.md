@@ -31,7 +31,7 @@
 ## ASDR
 
 - [x] Order parts
-- [ ] Schematic
+- [x] Schematic
 - [ ] V1 PCB 
  
 ## Mixer + Noise Source ✔️
