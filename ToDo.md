@@ -34,11 +34,11 @@
 - [ ] Schematic
 - [ ] V1 PCB 
  
-## Mixer + Noise Source
+## Mixer + Noise Source ✔️
 
 - [x] Order parts
 - [x] Schematic
-- [ ] V1 PCB
+- [x] V1 PCB
 
 ## VCA ✔️
 
