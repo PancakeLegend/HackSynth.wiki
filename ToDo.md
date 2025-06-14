@@ -16,11 +16,11 @@
 - [x] Schematic
 - [ ] V1 PCB
 
-## LFO
+## LFO ✔️ 
 
 - [x] Order parts
 - [x] Schematic
-- [ ] V1 PCB
+- [x] V1 PCB
 
 ## VCF
 
