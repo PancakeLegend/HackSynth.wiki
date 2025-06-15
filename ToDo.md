@@ -25,7 +25,7 @@
 ## VCF
 
 - [x] Order parts
-- [ ] Schematic
+- [x] Schematic
 - [ ] V1 PCB
 
 ## ASDR ✔️
