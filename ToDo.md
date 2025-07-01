@@ -22,7 +22,7 @@
 - [x] Schematic
 - [x] V1 PCB
 
-## VCF
+## VCF ✔️
 
 - [x] Order parts
 - [x] Schematic
