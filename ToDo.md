@@ -26,7 +26,7 @@
 
 - [x] Order parts
 - [x] Schematic
-- [ ] V1 PCB
+- [x] V1 PCB
 
 ## ASDR ✔️
 
@@ -45,3 +45,10 @@
 - [x] Order parts
 - [x] Schematic
 - [x] V1 PCB
+
+## Delay ✔️
+
+- [x] Order parts
+- [x] Schematic
+- [x] V1 PCB
+
