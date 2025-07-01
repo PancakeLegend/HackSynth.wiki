@@ -1,4 +1,4 @@
-## Power ✔️
+## Power
 
 - [x] Order parts
 - [x] Schematic
@@ -6,7 +6,7 @@
 - [x] Populate
 - [ ] Validate
 
-## MIDI to CV ✔️
+## MIDI to CV
 
 - [x] Order parts
 - [x] Schematic
@@ -23,7 +23,7 @@
 - [ ] Populate
 - [ ] Validate
 
-## LFO ✔️ 
+## LFO
 
 - [x] Order parts
 - [x] Schematic
@@ -31,7 +31,7 @@
 - [x] Populate
 - [ ] Validate
 
-## VCF ✔️
+## VCF
 
 - [x] Order parts
 - [x] Schematic
@@ -39,7 +39,7 @@
 - [ ] Populate
 - [ ] Validate
 
-## ASDR ✔️
+## ASDR
 
 - [x] Order parts
 - [x] Schematic
@@ -47,7 +47,7 @@
 - [ ] Populate
 - [ ] Validate
  
-## Mixer + Noise Source ✔️
+## Mixer + Noise Source
 
 - [x] Order parts
 - [x] Schematic
@@ -55,7 +55,7 @@
 - [ ] Populate
 - [ ] Validate
 
-## VCA ✔️
+## VCA
 
 - [x] Order parts
 - [x] Schematic
@@ -63,7 +63,7 @@
 - [ ] Populate
 - [ ] Validate
 
-## Delay ✔️
+## Delay
 
 - [x] Order parts
 - [x] Schematic
