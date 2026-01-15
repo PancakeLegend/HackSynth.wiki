@@ -12,15 +12,15 @@
 - [x] Schematic
 - [x] V1 PCB Ordered
 - [x] Populate
-- [ ] Flash
+- [x] Flash
 - [ ] Validate
 
 ## VCO
 
 - [x] Order parts
 - [x] Schematic
-- [ ] V1 PCB Ordered
-- [ ] Populate
+- [x] V1 PCB Ordered
+- [x] Populate
 - [ ] Validate
 
 ## LFO
@@ -36,7 +36,7 @@
 - [x] Order parts
 - [x] Schematic
 - [x] V1 PCB Ordered
-- [ ] Populate
+- [x] Populate
 - [ ] Validate
 
 ## ASDR
@@ -44,7 +44,7 @@
 - [x] Order parts
 - [x] Schematic
 - [x] V1 PCB Ordered
-- [ ] Populate
+- [x] Populate
 - [ ] Validate
  
 ## Mixer + Noise Source
@@ -52,7 +52,7 @@
 - [x] Order parts
 - [x] Schematic
 - [x] V1 PCB Ordered
-- [ ] Populate
+- [x] Populate
 - [ ] Validate
 
 ## VCA
@@ -60,7 +60,7 @@
 - [x] Order parts
 - [x] Schematic
 - [x] V1 PCB Ordered
-- [ ] Populate
+- [x] Populate
 - [ ] Validate
 
 ## Delay
@@ -68,6 +68,6 @@
 - [x] Order parts
 - [x] Schematic
 - [x] V1 PCB Ordered
-- [ ] Populate
+- [x] Populate
 - [ ] Validate
 
