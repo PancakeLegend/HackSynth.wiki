@@ -4,7 +4,7 @@
 - [x] Schematic
 - [x] V1 PCB Ordered
 - [x] Populate
-- [ ] Validate
+- [x] Validate
 
 ## MIDI to CV
 
@@ -21,7 +21,7 @@
 - [x] Schematic
 - [x] V1 PCB Ordered
 - [x] Populate
-- [ ] Validate
+- [ ] Validate - In progress
 
 ## LFO
 
@@ -29,7 +29,7 @@
 - [x] Schematic
 - [x] V1 PCB Ordered
 - [x] Populate
-- [ ] Validate
+- [x] Validate
 
 ## VCF
 
@@ -64,6 +64,14 @@
 - [ ] Validate
 
 ## Delay
+
+- [x] Order parts
+- [x] Schematic
+- [x] V1 PCB Ordered
+- [x] Populate
+- [ ] Validate
+
+## Chorus
 
 - [x] Order parts
 - [x] Schematic
