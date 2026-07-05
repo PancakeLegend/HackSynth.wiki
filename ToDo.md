@@ -20,7 +20,8 @@
 
 - [x] Order parts
 - [x] Schematic
-- [x] V1 PCB Ordered
+- [x] V1-0 PCB Ordered
+- [x] V1-1 PCB Ordered
 - [x] Populate
 - [ ] Validate - In progress
 
